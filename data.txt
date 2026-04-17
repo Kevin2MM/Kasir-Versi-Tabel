@@ -1,0 +1,6 @@
+001,Buku,5000
+002,Pensil,2500
+003,Pulpen,3000
+004,Penggaris,4000
+005,Penghapus,2000
+006,Tipex,4500
